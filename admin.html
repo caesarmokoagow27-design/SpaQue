@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dashboard admin — SpaQue</title>
+  <link rel="stylesheet" href="css/globals.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <script src="js/data.js"></script>
+  <script>
+    /* Halaman tertutup: yang belum login dialihkan ke halaman masuk */
+    var bolehLanjut = SpaQue.jaga("admin");
+  </script>
+</head>
+<body class="app" data-halaman="admin">
+  <header class="navbar" id="navbar"></header>
+
+  <main class="app-main">
+    <div class="kepala-admin">
+      <div>
+        <h1 class="judul-halaman">Dashboard admin</h1>
+        <p class="sub-halaman" id="tgl-admin">Ringkasan dan kendali antrean hari ini</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap" id="info-kapasitas"></div>
+    </div>
+
+    <section class="stat-admin" aria-label="Ringkasan hari ini" id="stat-admin"></section>
+
+    <div class="baris-admin">
+      <section class="kartu" aria-labelledby="h-grafik">
+        <div class="judul-kartu"><h2 id="h-grafik">Antrean per jam</h2><small>Jumlah pesanan berdasarkan jam mulai</small></div>
+        <div class="grafik-wrap"><div class="grafik" id="grafik" role="img" aria-label="Grafik jumlah antrean per jam"></div></div>
+      </section>
+      <section class="kartu aksi-cepat" aria-labelledby="h-cepat">
+        <div class="judul-kartu"><h2 id="h-cepat">Aksi cepat</h2></div>
+        <div id="aksi-cepat"></div>
+      </section>
+    </div>
+
+    <section class="kartu" style="margin-top:32px" aria-labelledby="h-tabel">
+      <div class="judul-kartu"><h2 id="h-tabel">Pesanan hari ini</h2><div class="filter" id="filter"></div></div>
+      <div class="gulir-x" style="border:0;border-radius:0"><table class="tabel tabel-admin"><thead><tr>
+        <th>Kode</th><th>Pelanggan</th><th>Layanan</th><th>Jam</th><th>Jenis</th><th>Status</th><th>Aksi</th>
+      </tr></thead><tbody id="isi-tabel"></tbody></table></div>
+      <div class="kosong sembunyi" id="tabel-kosong"><h3>Belum ada pesanan hari ini</h3><p>Pesanan dari pelanggan akan muncul di sini.</p></div>
+    </section>
+
+    <section class="alat-demo" aria-label="Alat bantu demo">
+      <p>Alat bantu demo: isi pesanan contoh untuk hari ini supaya dashboard dan antrean pelanggan bisa dicoba, atau kosongkan lagi.</p>
+      <div class="grup">
+        <button type="button" class="btn-kecil garis" id="isi-contoh">Isi data contoh</button>
+        <button type="button" class="btn-kecil bahaya" id="hapus-semua">Hapus semua pesanan</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
