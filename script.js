@@ -1,7 +1,7 @@
 /* ==========================================================
    SpaQue - interaksi halaman Masuk dan Daftar
    Isi: validasi form, lihat/sembunyikan sandi, pesan status,
-   pengecekan akun di localStorage (lewat js/data.js).
+   pengecekan akun di localStorage (lewat data.js).
    Aturan login: kotak "Sebagai admin" dicentang -> hanya akun admin
    yang dicek; tidak dicentang -> hanya akun pelanggan yang dicek.
    ========================================================== */

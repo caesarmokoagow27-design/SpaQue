@@ -158,7 +158,7 @@ h1.judul-halaman { font-size: clamp(32px, 3.2vw, 46px); line-height: 1.15; }
 .hero {
   position: relative; border-radius: 32px; overflow: hidden; min-height: clamp(380px, 38vw, 480px);
   display: flex; align-items: center; color: #fff;
-  background: #1f3527 url("../assets/image/hero-beranda.jpg") center / cover no-repeat;
+  background: #1f3527 url("hero-beranda.jpg") center / cover no-repeat;
 }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(31,53,39,.92) 0%, rgba(31,53,39,.58) 60%, rgba(31,53,39,.12) 100%); }
 .hero-isi { position: relative; padding: clamp(28px, 4.4vw, 56px); padding-bottom: clamp(70px, 7vw, 90px); max-width: 640px; }

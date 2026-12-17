@@ -36,17 +36,17 @@
 
   var LAYANAN_AWAL = [
     { id: 1, nama: "Pijat Refleksi", durasiMenit: 30, harga: 75000,
-      deskripsi: "Pijat titik refleksi kaki untuk meredakan pegal setelah beraktivitas.", gambar: "assets/image/layanan-refleksi.jpg" },
+      deskripsi: "Pijat titik refleksi kaki untuk meredakan pegal setelah beraktivitas.", gambar: "layanan-refleksi.jpg" },
     { id: 2, nama: "Pijat Tradisional", durasiMenit: 60, harga: 120000,
-      deskripsi: "Pijatan seluruh tubuh untuk melemaskan otot yang tegang.", gambar: "assets/image/layanan-tradisional.jpg" },
+      deskripsi: "Pijatan seluruh tubuh untuk melemaskan otot yang tegang.", gambar: "layanan-tradisional.jpg" },
     { id: 3, nama: "Pijat Relaksasi", durasiMenit: 90, harga: 150000,
-      deskripsi: "Pijat dengan minyak aromaterapi untuk ketenangan pikiran.", gambar: "assets/image/layanan-relaksasi.jpg" },
+      deskripsi: "Pijat dengan minyak aromaterapi untuk ketenangan pikiran.", gambar: "layanan-relaksasi.jpg" },
     { id: 4, nama: "Facial Glow", durasiMenit: 45, harga: 110000,
-      deskripsi: "Pembersihan dan perawatan wajah agar kulit terasa segar.", gambar: "assets/image/layanan-facial.jpg" },
+      deskripsi: "Pembersihan dan perawatan wajah agar kulit terasa segar.", gambar: "layanan-facial.jpg" },
     { id: 5, nama: "Lulur & Mandi Rempah", durasiMenit: 75, harga: 160000,
-      deskripsi: "Lulur tradisional dilanjutkan mandi rempah yang menenangkan.", gambar: "assets/image/layanan-lulur.jpg" },
+      deskripsi: "Lulur tradisional dilanjutkan mandi rempah yang menenangkan.", gambar: "layanan-lulur.jpg" },
     { id: 6, nama: "Hair Spa", durasiMenit: 60, harga: 130000,
-      deskripsi: "Perawatan kulit kepala dan rambut dengan krim dan pijat ringan.", gambar: "assets/image/layanan-hairspa.jpg" }
+      deskripsi: "Perawatan kulit kepala dan rambut dengan krim dan pijat ringan.", gambar: "layanan-hairspa.jpg" }
   ];
 
   var PENGATURAN_AWAL = { jamBuka: "09:00", jamTutup: "18:00", jumlahTerapis: 2 };
@@ -438,7 +438,7 @@
     }).join("");
     el.innerHTML =
       '<div class="navbar-isi">' +
-      '<a class="navbar-brand" href="beranda.html" aria-label="SpaQue, beranda"><img src="assets/image/logo-sage.svg" alt="" /><span>SpaQue</span></a>' +
+      '<a class="navbar-brand" href="beranda.html" aria-label="SpaQue, beranda"><img src="logo-sage.svg" alt="" /><span>SpaQue</span></a>' +
       '<nav class="navbar-menu" aria-label="Menu utama">' + tautan + "</nav>" +
       '<div class="navbar-user"><span class="avatar" aria-hidden="true">' + esc((nama || "?").charAt(0).toUpperCase()) + "</span>" +
       '<span class="nama-user">' + esc(nama) + "</span>" +
@@ -453,7 +453,7 @@
     el.className = "navbar navbar-admin";
     el.innerHTML =
       '<div class="navbar-isi">' +
-      '<a class="navbar-brand" href="admin.html" aria-label="SpaQue, dashboard admin"><img src="assets/image/logo-putih.svg" alt="" /><span>SpaQue</span></a>' +
+      '<a class="navbar-brand" href="admin.html" aria-label="SpaQue, dashboard admin"><img src="logo-putih.svg" alt="" /><span>SpaQue</span></a>' +
       '<span class="label-admin">Admin</span><span class="ruang"></span>' +
       '<button type="button" class="btn-kecil garis-putih" id="tombol-keluar">Keluar</button>' +
       "</div>";
@@ -464,7 +464,7 @@
     var el = document.getElementById("footer");
     if (!el) return;
     el.innerHTML =
-      '<div class="footer-isi"><div><div class="footer-brand"><img src="assets/image/logo-putih.svg" alt="" /><span>SpaQue</span></div>' +
+      '<div class="footer-isi"><div><div class="footer-brand"><img src="logo-putih.svg" alt="" /><span>SpaQue</span></div>' +
       "<p>Simulasi antrean dan pemesanan layanan. Spa hanya contoh penerapan.</p></div>" +
       '<div class="footer-kanan"><nav aria-label="Menu footer">' +
       MENU.map(function (m) { return '<a href="' + m[1] + '">' + m[2] + "</a>"; }).join("") +
